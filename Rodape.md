@@ -1,1 +1,0 @@
-<p>by PHSS. &copy;</p>
