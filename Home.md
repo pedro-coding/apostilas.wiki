@@ -5,7 +5,7 @@
 <img src="https://cio.com.br/wp-content/uploads/2019/11/por-que-a-linguagem-rust-esta-em-ascensao.jpg" widht: 100px;>
 
 <h2> Porque compartilhei essas apostilas? </h2>
-<p> Vejo muitas pessoas me perguntando, "como ser um hacker?
+<p>Vejo muitas pessoas me perguntando, "como ser um hacker?
 como adentrar na área de segurança da informação? por onde começar na área de ti?". 
 Então resolvi trazer um mega pack de apostilas para estar estudando 
 e entendendo melhor a área, pois não se pode se tornar um hacker 
