@@ -1,5 +1,3 @@
-<pre>
-
 <h1>Sobre as apostilas</h1>
 <h3>by PHSS</h3>
 <img src="https://cio.com.br/wp-content/uploads/2019/11/por-que-a-linguagem-rust-esta-em-ascensao.jpg" widht: 100px;>
@@ -15,5 +13,3 @@ eu não sabia por onde começar, demorei anos para aprender o que sei hoje e ade
 E com vontade de ajudar e compartilhar conteúdo juntei essas apostilas e compartilhei para
 ajudar mais pessoas.
 <p>Todos os créditos estão nas apostilas!</p>
-
-</pre>
