@@ -13,3 +13,5 @@ eu não sabia por onde começar, demorei anos para aprender o que sei hoje e ade
 E com vontade de ajudar e compartilhar conteúdo juntei essas apostilas e compartilhei para
 ajudar mais pessoas.
 <p>Todos os créditos estão nas apostilas!</p>
+
+<footer><p>by PHSS&copy;</footer>
